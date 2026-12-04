@@ -234,7 +234,7 @@ export default function ONas() {
                                 Meste. Opravujeme a servisujeme osobné autá všetkých značiek a modelov, od výmeny oleja a
                                 prezutia až po rozvody, prevodovky, turbá a vstrekovače. Chodia k nám vodiči z Nového Mesta,
                                 Rače, Vajnor, Ružinova, Starého Mesta, Karlovej Vsi aj Dúbravky. Podľa faktúr sme opravili
-                                viac ako 1 200 áut a na Google máme hodnotenie 5,0 z viac ako 50 recenzií.
+                                viac ako 1 200 áut a na Google máme hodnotenie 5,0 zo 60 recenzií.
                             </p>
                             <p className="border-l-2 border-[#E31C25] pl-4 text-white font-semibold">
                                 Ludato Family opravuje a servisuje osobné autá všetkých značiek pre vodičov z Bratislavy a
@@ -355,7 +355,7 @@ export default function ONas() {
                         <div className={text} style={inter}>
                             <ul className="space-y-2">
                                 {[
-                                    ['Hodnotenie 5,0 na Google', 'z viac ako 50 recenzií.'],
+                                    ['Hodnotenie 5,0 na Google', 'zo 60 recenzií.'],
                                     [
                                         'Viac ako 1 200 opravených áut',
                                         ', z toho 65 % náročné opravy (podľa faktúr k septembru 2026).',
