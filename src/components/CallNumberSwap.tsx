@@ -14,8 +14,8 @@ import { usePathname } from 'next/navigation';
 // markup (mobile menu, animated sections), because the site switches pages
 // without a reload and would otherwise show the original number again.
 
-const ORIGINAL_TEXT = '0944 236 257';
-const ORIGINAL_HREF = 'tel:+421944236257';
+const ORIGINAL_TEXT = '0944 763 725';
+const ORIGINAL_HREF = 'tel:+421944763725';
 
 type CallNumber = { formatted: string; mobile: string };
 

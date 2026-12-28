@@ -65,7 +65,7 @@ const config: LandingConfig = {
     areas: ['raca', 'ruzinov', 'karlova-ves'],
     faq: [
         { q: 'Servisujete všetky značky?', a: 'Áno, autá všetkých značiek a modelov.' },
-        { q: 'Musím sa objednať vopred?', a: 'Odporúčame to, najrýchlejšie je zavolať na 0944 236 257.' },
+        { q: 'Musím sa objednať vopred?', a: 'Odporúčame to, najrýchlejšie je zavolať na 0944 763 725.' },
         { q: 'Máte náhradné auto?', a: 'Áno, za 35 € na deň, pri servise nad 1000 € zadarmo a pri poistnej udalosti ho hradí poisťovňa.' },
         {
             q: 'Vedeli by ste skontrolovať auto pred kúpou?',

@@ -150,7 +150,7 @@ const inter = { fontFamily: 'var(--font-inter)' };
 const steps: { title: string; body: React.ReactNode }[] = [
     {
         title: 'Objednáte sa.',
-        body: 'Zavoláte na 0944 236 257 alebo si vyberiete termín v online rezervácii.',
+        body: 'Zavoláte na 0944 763 725 alebo si vyberiete termín v online rezervácii.',
     },
     {
         title: 'Najprv zistíme príčinu.',
@@ -401,8 +401,8 @@ export default function ONas() {
                                     Odborárska 52, 831 02 Bratislava, Nové Mesto
                                     <br />
                                     Telefón:{' '}
-                                    <a href="tel:+421944236257" className={link}>
-                                        0944 236 257
+                                    <a href="tel:+421944763725" className={link}>
+                                        0944 763 725
                                     </a>
                                     <br />
                                     E-mail:{' '}
@@ -418,12 +418,12 @@ export default function ONas() {
                                 <div>
                                     <p>Otváracie hodiny:</p>
                                     <ul>
-                                        <li>pondelok až štvrtok 9:00 až 19:00</li>
+                                        <li>pondelok až štvrtok 8:00 až 17:00</li>
                                         <li>piatok 7:00 až 16:00</li>
                                         <li>sobota a nedeľa zatvorené</li>
                                     </ul>
                                 </div>
-                                <p>Cez Vianoce máme zatvorené od 23. decembra 2026 do 10. januára 2027.</p>
+                                <p>Na Nový rok 1. januára 2027 máme zatvorené.</p>
                             </div>
                             <div className="relative min-h-[280px] rounded-sm overflow-hidden border border-white/10">
                                 <iframe
@@ -481,7 +481,7 @@ export default function ONas() {
                     <div className="max-w-3xl mx-auto">
                         <InlineCta
                             heading="Objednajte sa"
-                            text="Zavolajte na 0944 236 257 alebo si vyberte termín v online rezervácii. Cenovú ponuku dostanete do 48 hodín a cenu poznáte skôr, než začneme."
+                            text="Zavolajte na 0944 763 725 alebo si vyberte termín v online rezervácii. Cenovú ponuku dostanete do 48 hodín a cenu poznáte skôr, než začneme."
                             secondaryBooking="o_nas"
                             secondaryLabel="Rezervovať termín"
                         />

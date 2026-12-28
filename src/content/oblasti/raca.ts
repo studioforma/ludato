@@ -24,7 +24,7 @@ const content: ServiceContent = [
         type: 'text',
         heading: 'Ako sa k nám dostanete z Rače',
         paragraphs: [
-            'Z Rače je to k nám najjednoduchšie cez Púchovskú a Račiansku. Cesta trvá orientačne 10 až 15 minút, v rannej a poobednej špičke na Račianskej môže byť dlhšia. Ak cestujete do práce cez Nové Mesto, auto môžete nechať u nás a vyzdvihnúť si ho, keď pôjdete späť. Od pondelka do štvrtka máme otvorené do 19:00.',
+            'Z Rače je to k nám najjednoduchšie cez Púchovskú a Račiansku. Cesta trvá orientačne 10 až 15 minút, v rannej a poobednej špičke na Račianskej môže byť dlhšia. Ak cestujete do práce cez Nové Mesto, auto môžete nechať u nás a vyzdvihnúť si ho, keď pôjdete späť. Od pondelka do štvrtka máme otvorené do 17:00.',
             'Ak sa vám do servisu nechce alebo auto nie je pojazdné, nemusíte nikam chodiť. Auto vyzdvihneme v rámci Bratislavy a okolia za 50 € a nepojazdné vozidlo odtiahneme za 170 €.',
         ],
     },
@@ -178,7 +178,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Musím sa objednať vopred?',
-                a: 'Odporúčame to, hlavne v sezóne prezúvania. Najrýchlejšie je zavolať na 0944 236 257.',
+                a: 'Odporúčame to, hlavne v sezóne prezúvania. Najrýchlejšie je zavolať na 0944 763 725.',
             },
         ],
     },

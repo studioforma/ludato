@@ -24,11 +24,11 @@ výmenu robí `src/components/CallNumberSwap.tsx`.
 
 Pravidlá pri úpravách webu:
 
-- **Zobrazené číslo píš vždy presne ako `0944 236 257`** (národný formát).
-  Iný zápis (`+421 944 236 257`, `+421944236257`, bez medzier…) sa nevymení
+- **Zobrazené číslo píš vždy presne ako `0944 763 725`** (národný formát).
+  Iný zápis (`+421 944 236 257`, `+421944763725`, bez medzier…) sa nevymení
   a hovor z reklamy sa nezapočíta. Medzinárodný formát s "+" spôsoboval chybu
   errorCode 14 / cc=ZZ (podpora Google Ads, case 8-6626000041470).
-- **tel: odkazy vždy ako `href="tel:+421944236257"`.** Iný tvar sa nevymení.
+- **tel: odkazy vždy ako `href="tel:+421944763725"`.** Iný tvar sa nevymení.
 - Platí to aj pre nové stránky a texty v `src/content/sluzby/*.ts`.
 - JSON-LD schéma (`telephone` v `layout.tsx`) a maily z formulárov majú mať
   vždy skutočné číslo. `CallNumberSwap` skripty nemení, nič netreba riešiť.
@@ -48,7 +48,7 @@ vrátil presmerovacie číslo 0800 223 787 a `CallNumberSwap` ho dosadil na str�
 - `cc=ZZ` v požiadavke `wcm` je normálne. Google ho posiela napevno
   (`countryNameCode="ZZ"`), s krajinou to nesúvisí.
 - Skript si URL požiadavky `wcm` ukladá do localStorage na 3 hodiny, pod kľúč
-  `<conversion label>,<číslice čísla>`, napr. `2kV5CJOU0YsdEMv8gdJE,0944236257`,
+  `<conversion label>,<číslice čísla>`, napr. `2kV5CJOU0YsdEMv8gdJE,0944763725`,
   a k nemu `..._expiresAt`. Kým platí, posiela stále tú istú uloženú URL.
 - gclid berie skript z `location.href` v momente vytvorenia požiadavky. gclaw
   z cookie `_gcl_aw` číta len pri udelenom súhlase.
@@ -73,9 +73,9 @@ Pravidlá:
 
 - Nevolať `ludatoConfigureCallTracking` pred udelením súhlasu.
 - Text čísla na webe musí ostať zhodný s `phone_conversion_number`
-  (`'0944 236 257'`) a s `ORIGINAL_TEXT` v `CallNumberSwap.tsx`.
-- tel: odkazy nechať `tel:+421944236257`, JSON-LD `telephone` nechať
-  `+421944236257`.
+  (`'0944 763 725'`) a s `ORIGINAL_TEXT` v `CallNumberSwap.tsx`.
+- tel: odkazy nechať `tel:+421944763725`, JSON-LD `telephone` nechať
+  `+421944763725`.
 
 ## Build
 

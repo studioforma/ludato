@@ -104,7 +104,7 @@ const bratislavaServices = [
 const faq = [
     {
         q: 'Musím sa vopred objednať?',
-        a: 'Objednanie vopred odporúčame, vieme sa tak lepšie pripraviť a nemusíte čakať. Niektoré jednoduchšie práce ale zvládneme aj na počkanie, najlepšie je nám vopred zavolať na 0944 236 257 a dohodneme sa.',
+        a: 'Objednanie vopred odporúčame, vieme sa tak lepšie pripraviť a nemusíte čakať. Niektoré jednoduchšie práce ale zvládneme aj na počkanie, najlepšie je nám vopred zavolať na 0944 763 725 a dohodneme sa.',
     },
     {
         q: 'Je možné platiť kartou?',
@@ -728,11 +728,11 @@ export default function KdePosobime() {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <a
-                                href="tel:+421944236257"
+                                href="tel:+421944763725"
                                 className="inline-flex items-center justify-center gap-3 bg-[#E31C25] hover:bg-[#c0151d] text-white font-bold px-8 py-4 text-sm tracking-widest uppercase rounded-sm transition-all duration-300"
                                 style={{ fontFamily: 'var(--font-montserrat)' }}
                             >
-                                0944 236 257
+                                0944 763 725
                             </a>
                             <Link
                                 href="/nacenenie"

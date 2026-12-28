@@ -200,7 +200,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Ako si objednám pneumatiky?',
-                a: 'Zavolajte na 0944 236 257 alebo vyplňte formulár na nacenenie a napíšte rozmer, sezónu a preferovanú značku.',
+                a: 'Zavolajte na 0944 763 725 alebo vyplňte formulár na nacenenie a napíšte rozmer, sezónu a preferovanú značku.',
             },
         ],
     },

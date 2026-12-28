@@ -13,7 +13,7 @@ const faq = [
     },
     {
         q: 'Kedy sa mi ozvete?',
-        a: 'Ozveme sa vám do 48 hodín, rovnako ako pri správe z kontaktného formulára. Ak to súrne potrebujete, zavolajte na 0944 236 257.',
+        a: 'Ozveme sa vám do 48 hodín, rovnako ako pri správe z kontaktného formulára. Ak to súrne potrebujete, zavolajte na 0944 763 725.',
     },
     {
         q: 'Prečo chcete auto a ŠPZ alebo VIN?',

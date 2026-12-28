@@ -81,7 +81,7 @@ const content: ServiceContent = [
         heading: 'Keď auto nejde alebo oprava trvá dlhšie',
         paragraphs: [
             'Nepojazdné auto odtiahneme za 170 €. Ak oprava trvá dlhšie, náhradné vozidlo stojí 35 € na deň, pri servise nad 1000 € je zadarmo a pri poistnej udalosti ho hradí poisťovňa. Dostupnosť si overte pri objednaní.',
-            'Otvorené máme od pondelka do štvrtka 9:00 až 19:00 a v piatok 7:00 až 16:00.',
+            'Otvorené máme od pondelka do štvrtka 8:00 až 17:00 a v piatok 7:00 až 16:00.',
         ],
     },
     {
@@ -110,7 +110,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Ako sa objednám?',
-                a: 'Zavolajte na 0944 236 257 alebo vyplňte formulár na nacenenie.',
+                a: 'Zavolajte na 0944 763 725 alebo vyplňte formulár na nacenenie.',
             },
         ],
     },

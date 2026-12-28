@@ -11,12 +11,12 @@ import { getArea } from '@/lib/areas';
 
 // Google Ads landing pages (/lp/*). One template, two pages. No main menu and
 // no links to other pages, noindex, not in the sitemap. The phone number is
-// always written as 0944 236 257 / tel:+421944236257 so the call tracking in
+// always written as 0944 763 725 / tel:+421944763725 so the call tracking in
 // layout.tsx (CallNumberSwap, PhoneClickTracking) works exactly as elsewhere.
 
-const PHONE_TEXT = '0944 236 257';
-const PHONE_HREF = 'tel:+421944236257';
-const HOURS = 'Pondelok až štvrtok 9:00 až 19:00, piatok 7:00 až 16:00, sobota a nedeľa zatvorené';
+const PHONE_TEXT = '0944 763 725';
+const PHONE_HREF = 'tel:+421944763725';
+const HOURS = 'Pondelok až štvrtok 8:00 až 17:00, piatok 7:00 až 16:00, sobota a nedeľa zatvorené';
 
 export type PriceRef = { category: string; service: string; label?: string };
 export type PriceTable = { heading: string; rows: PriceRef[]; footnotes?: string[] };

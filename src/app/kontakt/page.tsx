@@ -22,7 +22,7 @@ const kontaktBreadcrumb = breadcrumbSchema([
 ]);
 
 export const metadata: Metadata = {
-    title: 'Kontakt autoservis Bratislava – Nové Mesto | Odborárska 52, telefón 0944 236 257, otváracie hodiny a mapa | Ludato Family Autoservis a Pneuservis',
+    title: 'Kontakt autoservis Bratislava – Nové Mesto | Odborárska 52, telefón 0944 763 725, otváracie hodiny a mapa | Ludato Family Autoservis a Pneuservis',
     description:
         'Kontaktujte Ludato Family Autoservis a Pneuservis, Odborárska 52, Bratislava, Nové Mesto. Telefón, email, otváracie hodiny a mapa.',
     alternates: { canonical: '/kontakt' },
@@ -39,7 +39,7 @@ export default function Kontakt() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(kontaktBreadcrumb) }} />
             <Navbar />
             <div className="pt-20">
-                <ContactSection asPageHeading />
+                <ContactSection asPageHeading ownerPhone />
             </div>
             <section className="bg-[#111111] pb-24 lg:pb-32">
                 <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">

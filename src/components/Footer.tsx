@@ -97,7 +97,7 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-2">
                                 <span className="text-[#E31C25]">✆</span>
-                                <a href="tel:+421944236257" className="hover:text-[#E31C25] transition-colors">0944 236 257</a>
+                                <a href="tel:+421944763725" className="hover:text-[#E31C25] transition-colors">0944 763 725</a>
                             </li>
                             <li className="flex items-center gap-2">
                                 <span className="text-[#E31C25]">✉</span>
@@ -118,7 +118,7 @@ export default function Footer() {
                             <li className="flex items-start gap-2">
                                 <span className="text-[#E31C25] mt-0.5">🕐</span>
                                 <span>
-                                    Pondelok–Štvrtok: 9:00–19:00<br />
+                                    Pondelok–Štvrtok: 8:00–17:00<br />
                                     Piatok: 7:00–16:00<br />
                                     Sobota–Nedeľa: zatvorené
                                 </span>

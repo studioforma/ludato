@@ -11,17 +11,21 @@ import { readLeadOrigin } from '@/lib/leadOrigin';
 // quote turns it into the quote form (LP Autoservis): phone and "ŠPZ alebo VIN"
 // required, email optional, sent as formType 'quote'. The plate or VIN goes only
 // into the email, never into the lead statistics sheet.
+// ownerPhone (only /kontakt) adds the owner's number as plain text: no tel:
+// link, so the Ads call swap and the phone-click conversion never touch it.
 // Defaults keep the homepage and /kontakt exactly as they are.
 export default function ContactSection({
     asPageHeading = false,
     variant = 'dark',
     formOnly = false,
     quote = false,
+    ownerPhone = false,
 }: {
     asPageHeading?: boolean;
     variant?: 'dark' | 'light';
     formOnly?: boolean;
     quote?: boolean;
+    ownerPhone?: boolean;
 }) {
     const Heading = asPageHeading ? 'h1' : 'h2';
     const light = variant === 'light';
@@ -214,9 +218,22 @@ export default function ContactSection({
                                         </svg>
                                     ),
                                     label: 'Telefón',
-                                    value: '0944 236 257',
-                                    href: 'tel:+421944236257',
+                                    value: '0944 763 725',
+                                    href: 'tel:+421944763725',
                                 },
+                                ...(ownerPhone
+                                    ? [
+                                          {
+                                              icon: (
+                                                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                                  </svg>
+                                              ),
+                                              label: 'Majiteľ',
+                                              value: '0944 236 257',
+                                          },
+                                      ]
+                                    : []),
                                 {
                                     icon: (
                                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -224,7 +241,7 @@ export default function ContactSection({
                                         </svg>
                                     ),
                                     label: 'Otváracie hodiny',
-                                    value: 'Pondelok–Štvrtok 9:00–19:00 | Piatok 7:00–16:00 | Sobota – Nedeľa zatvorené',
+                                    value: 'Pondelok–Štvrtok 8:00–17:00 | Piatok 7:00–16:00 | Sobota – Nedeľa zatvorené',
                                 },
                             ].map((item) => (
                                 <div key={item.label} className="flex items-start gap-4 bg-white/5 border border-white/10 rounded-sm p-4">
