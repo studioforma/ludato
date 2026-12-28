@@ -423,7 +423,6 @@ export default function ONas() {
                                         <li>sobota a nedeľa zatvorené</li>
                                     </ul>
                                 </div>
-                                <p>Na Nový rok 1. januára 2027 máme zatvorené.</p>
                             </div>
                             <div className="relative min-h-[280px] rounded-sm overflow-hidden border border-white/10">
                                 <iframe

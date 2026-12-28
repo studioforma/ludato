@@ -28,10 +28,10 @@ export default function HoursNotice({ collapsed }: { collapsed: boolean }) {
             >
                 {/* Phones get a short line so the strip stays one row and does not push the logo over the hero. */}
                 <span className="sm:hidden">
-                    <strong className="font-bold">Nové hodiny:</strong> Po až Št 8 až 17 h, Pi 7 až 16 h
+                    <strong className="font-bold">Od 1. 1. nové hodiny:</strong> Po až Št 8 až 17 h, Pi 7 až 16 h
                 </span>
                 <span className="hidden sm:inline">
-                    <strong className="font-bold">Od 28. decembra máme nové otváracie hodiny:</strong>{' '}
+                    <strong className="font-bold">Od 1. januára máme nové otváracie hodiny:</strong>{' '}
                     pondelok až štvrtok 8:00 až 17:00, piatok 7:00 až 16:00.
                 </span>
             </p>
