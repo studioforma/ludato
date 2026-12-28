@@ -60,7 +60,7 @@ const localBusinessSchema = {
   description:
     "Ludato Family opravuje a servisuje osobné autá všetkých značiek pre vodičov z Bratislavy a okolia, v dielni na Odborárskej 52 v Novom Meste.",
   taxID: "2122815046",
-  telephone: "+421944236257",
+  telephone: "+421944763725",
   email: "ludato.recepcia@gmail.com",
   url: `${SITE}/`,
   image: [
@@ -101,8 +101,8 @@ const localBusinessSchema = {
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
-      opens: "09:00",
-      closes: "19:00",
+      opens: "08:00",
+      closes: "17:00",
     },
     {
       "@type": "OpeningHoursSpecification",
@@ -115,7 +115,7 @@ const localBusinessSchema = {
   currenciesAccepted: "EUR",
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+421944236257",
+    telephone: "+421944763725",
     contactType: "customer service",
     email: "ludato.recepcia@gmail.com",
     areaServed: "SK",
@@ -213,7 +213,7 @@ export default function RootLayout({
                   }
                 } catch (e) {}
                 gtag('config', 'AW-18425609803/2kV5CJOU0YsdEMv8gdJE', {
-                  'phone_conversion_number': '0944 236 257',
+                  'phone_conversion_number': '0944 763 725',
                   'phone_conversion_callback': function (formattedNumber, mobileNumber) {
                     // With a callback Google does not swap the number itself.
                     // CallNumberSwap applies it to text and tel: links, and

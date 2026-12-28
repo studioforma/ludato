@@ -98,8 +98,8 @@ export default function OchranaOsobnychUdajov() {
                                 ludato.recepcia@gmail.com
                             </a>{' '}
                             alebo na čísle{' '}
-                            <a href="tel:+421944236257" className="text-[#E31C25] hover:text-white underline">
-                                0944 236 257
+                            <a href="tel:+421944763725" className="text-[#E31C25] hover:text-white underline">
+                                0944 763 725
                             </a>
                             .
                         </p>

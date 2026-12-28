@@ -213,7 +213,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Ako sa objednám?',
-                a: 'Zavolajte na 0944 236 257 alebo vyplňte formulár na nacenenie.',
+                a: 'Zavolajte na 0944 763 725 alebo vyplňte formulár na nacenenie.',
             },
         ],
     },

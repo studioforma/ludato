@@ -10,7 +10,7 @@ import OnlineBookingLink from '@/components/OnlineBookingLink';
 import { formatPriceWithVat, pricingCategories, withVat, type PriceItem, type PricingCategory } from '@/lib/pricing';
 
 const hours = [
-    { day: 'Pondelok – Štvrtok', time: '9:00 – 19:00' },
+    { day: 'Pondelok – Štvrtok', time: '8:00 – 17:00' },
     { day: 'Piatok', time: '7:00 – 16:00' },
     { day: 'Sobota – Nedeľa', time: 'Zatvorené' },
 ];
@@ -406,8 +406,8 @@ export default function CennikPage() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <span className="text-[#E31C25] flex-shrink-0 text-base">📞</span>
-                                <a href="tel:+421944236257" className="hover:text-[#E31C25] transition-colors font-medium">
-                                    0944 236 257
+                                <a href="tel:+421944763725" className="hover:text-[#E31C25] transition-colors font-medium">
+                                    0944 763 725
                                 </a>
                             </li>
                         </ul>

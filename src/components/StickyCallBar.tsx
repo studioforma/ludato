@@ -10,7 +10,7 @@ export const COOKIE_DECIDED = 'ludato:cookie-decided';
 // Fixed call bar at the bottom of the screen on mobile and tablet. Desktop has
 // the phone in the NAP strip and the navbar. It stays hidden while the cookie
 // bar is up, so the two never cover each other. The number is written exactly
-// as 0944 236 257 so Google Ads call tracking swaps it (see README).
+// as 0944 763 725 so Google Ads call tracking swaps it (see README).
 export default function StickyCallBar() {
     const [visible, setVisible] = useState(false);
 
@@ -43,7 +43,7 @@ export default function StickyCallBar() {
             >
                 <div className="flex items-stretch h-[72px]">
                     <a
-                        href="tel:+421944236257"
+                        href="tel:+421944763725"
                         className="flex-1 flex items-center justify-center gap-3 text-white active:bg-[#c0151d] transition-colors"
                         style={{ fontFamily: 'var(--font-montserrat)' }}
                     >
@@ -52,7 +52,7 @@ export default function StickyCallBar() {
                         </svg>
                         <span className="flex flex-col leading-tight text-left">
                             <span className="text-xs md:text-[10px] font-semibold tracking-[0.25em] uppercase text-white/80">Zavolať</span>
-                            <span className="text-base font-black tracking-wide">0944 236 257</span>
+                            <span className="text-base font-black tracking-wide">0944 763 725</span>
                         </span>
                     </a>
                     <Link

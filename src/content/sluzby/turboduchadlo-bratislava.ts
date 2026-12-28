@@ -192,7 +192,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Ako sa objednám?',
-                a: 'Zavolajte na 0944 236 257 a opíšte príznaky. Dohodneme termín na diagnostiku a podľa výsledku ďalší postup.',
+                a: 'Zavolajte na 0944 763 725 a opíšte príznaky. Dohodneme termín na diagnostiku a podľa výsledku ďalší postup.',
             },
         ],
     },

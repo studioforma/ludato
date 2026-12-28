@@ -24,7 +24,7 @@ const content: ServiceContent = [
         type: 'text',
         heading: 'Ako sa k nám dostanete z Rače',
         paragraphs: [
-            'Z Rače je to k nám najjednoduchšie cez Púchovskú a Račiansku. Cesta trvá orientačne 10 až 15 minút, v rannej a poobednej špičke na Račianskej môže byť dlhšia. Ak cestujete do práce cez Nové Mesto, auto môžete nechať u nás a vyzdvihnúť si ho, keď pôjdete späť. Od pondelka do štvrtka máme otvorené do 19:00.',
+            'Z Rače je to k nám najjednoduchšie cez Púchovskú a Račiansku. Cesta trvá orientačne 10 až 15 minút, v rannej a poobednej špičke na Račianskej môže byť dlhšia. Ak cestujete do práce cez Nové Mesto, auto môžete nechať u nás a vyzdvihnúť si ho, keď pôjdete späť. Od pondelka do štvrtka máme otvorené do 17:00.',
             'Ak sa vám do servisu nechce alebo auto nie je pojazdné, nemusíte nikam chodiť. Auto vyzdvihneme v rámci Bratislavy a okolia za 50 € a nepojazdné vozidlo odtiahneme za 170 €.',
         ],
     },
@@ -75,7 +75,7 @@ const content: ServiceContent = [
         type: 'text',
         heading: 'Prečo si nás vyberajú vodiči z Rače',
         paragraphs: [
-            'Sme rodinný servis, ktorý vedú Lucia, Damian a Tomáš. O vašom aute sa rozprávate priamo s tým, kto na ňom robí, nie s recepciou veľkej siete. Od otvorenia sme opravili viac ako 1 200 áut a na Google máme hodnotenie 5,0 z viac ako 50 recenzií.',
+            'Sme rodinný servis, ktorý vedú Lucia, Damian a Tomáš. O vašom aute sa rozprávate priamo s tým, kto na ňom robí, nie s recepciou veľkej siete. Od otvorenia sme opravili viac ako 1 200 áut a na Google máme hodnotenie 5,0 zo 60 recenzií.',
             'Ceny nájdete vopred v našom [cenníku](/cennik) a pred každou väčšou opravou vám povieme, čo sme našli a koľko to bude stáť. Bez súhlasu nič navyše nerobíme.',
         ],
     },
@@ -178,7 +178,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Musím sa objednať vopred?',
-                a: 'Odporúčame to, hlavne v sezóne prezúvania. Najrýchlejšie je zavolať na 0944 236 257.',
+                a: 'Odporúčame to, hlavne v sezóne prezúvania. Najrýchlejšie je zavolať na 0944 763 725.',
             },
         ],
     },

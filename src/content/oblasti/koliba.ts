@@ -95,7 +95,7 @@ const content: ServiceContent = [
             },
             {
                 q: 'Koľko bude stáť výmena spojky na mojom aute?',
-                a: 'Závisí od auta a dielov. Napíšte nám typ auta cez formulár na nacenenie alebo zavolajte na 0944 236 257 a cenu vám povieme vopred.',
+                a: 'Závisí od auta a dielov. Napíšte nám typ auta cez formulár na nacenenie alebo zavolajte na 0944 763 725 a cenu vám povieme vopred.',
             },
         ],
     },
